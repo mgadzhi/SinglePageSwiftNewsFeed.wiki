@@ -3,3 +3,4 @@
 * https://developer.apple.com/library/ios/documentation/General/Conceptual/ConcurrencyProgrammingGuide/Introduction/Introduction.html - Concurrency programming guide
 * https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/URLLoadingSystem/URLLoadingSystem.html - URL Loading System Programming Guide. Специальный guide с рекомендациями по тому, как получать данные по API.
 * https://developer.apple.com/library/ios/documentation/2DDrawing/Conceptual/DrawingPrintingiOS/Introduction/Introduction.html - Drawing and printing guide. Возможно, не понадобится.
+* https://developer.apple.com/library/ios/documentation/UIKit/Reference/UINavigationController_Class/ - UINavigationController. Организация нескольких view внутри приложения.
