@@ -1,0 +1,5 @@
+* https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html - iOS Programming Guide. Большой обзорный текст про архитектуру и основы создания iOS приложений
+* https://developer.apple.com/library/ios/documentation/EventHandling/Conceptual/EventHandlingiPhoneOS/Introduction/Introduction.html - Event handling guide
+* https://developer.apple.com/library/ios/documentation/General/Conceptual/ConcurrencyProgrammingGuide/Introduction/Introduction.html - Concurrency programming guide
+* https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/URLLoadingSystem/URLLoadingSystem.html - URL Loading System Programming Guide. Специальный guide с рекомендациями по тому, как получать данные по API.
+* https://developer.apple.com/library/ios/documentation/2DDrawing/Conceptual/DrawingPrintingiOS/Introduction/Introduction.html - Drawing and printing guide. Возможно, не понадобится.
