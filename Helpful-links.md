@@ -6,3 +6,4 @@
 * https://developer.apple.com/library/ios/documentation/UIKit/Reference/UINavigationController_Class/ - UINavigationController. Организация нескольких view внутри приложения.
 * https://developer.apple.com/library/ios/documentation/WindowsViews/Conceptual/ViewPG_iPhoneOS/CreatingViews/CreatingViews.html - View programming guide.
 * https://developer.apple.com/library/ios/featuredarticles/ViewControllerPGforiPhoneOS/Introduction/Introduction.html - View controller programming guide.
+* http://www.appcoda.com/introduction-auto-layout/ - Годное введение в Auto Layout. Это фича, которая позволяет корректно масштабировать приложение для разных экранов.
